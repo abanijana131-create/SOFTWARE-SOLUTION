@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Software Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0f2027; color: #ffffff; display: flex; flex-direction: column; min-height: 100vh; }
+        .top-bar { background: rgba(0, 0, 0, 0.85); color: #ecf0f1; padding: 10px 20px; font-size: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .top-bar span { margin-right: 20px; }
+        .top-bar i { color: #00d2ff; margin-right: 5px; }
+        header { background: rgba(15, 32, 39, 0.95); backdrop-filter: blur(10px); box-shadow: 0 4px 20px rgba(0,0,0,0.5); position: sticky; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+        .logo { font-size: 26px; font-weight: bold; color: #ffffff; text-transform: uppercase; letter-spacing: 1px; }
+        .logo span { color: #00d2ff; }
+        .nav-links { list-style: none; display: flex; gap: 25px; }
+        .nav-links a { text-decoration: none; color: #cfd8dc; font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: #00d2ff; }
+        
+        .services-section { max-width: 1200px; margin: 50px auto; padding: 0 20px; flex: 1; }
+        .section-title { text-align: center; font-size: 34px; margin-bottom: 10px; color: #ffffff; }
+        .section-subtitle { text-align: center; color: #00d2ff; font-size: 16px; margin-bottom: 40px; }
+        
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        
+        .service-card { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,0.3); transition: transform 0.3s, border-color 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
+        .service-card:hover { transform: translateY(-8px); border-color: #00d2ff; }
+        
+        .service-img { width: 100%; height: 200px; object-fit: cover; border-bottom: 2px solid #00d2ff; }
+        .service-info { padding: 20px; }
+        .service-info h3 { font-size: 20px; margin-bottom: 10px; color: #00d2ff; }
+        .service-info p { font-size: 14px; color: #cfd8dc; line-height: 1.5; margin-bottom: 20px; }
+        
+        .explore-btn { display: inline-block; background: transparent; color: #00d2ff; border: 1px solid #00d2ff; padding: 8px 20px; border-radius: 20px; font-weight: 600; text-decoration: none; font-size: 14px; transition: background 0.3s, color 0.3s; }
+        .explore-btn:hover { background: #00d2ff; color: #0f2027; }
+
+        footer { background: rgba(11, 24, 30, 0.95); color: #ecf0f1; padding: 40px 20px 20px 20px; border-top: 1px solid rgba(255, 255, 255, 0.1); margin-top: auto; }
+        .footer-content { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 30px; }
+        .footer-section h3 { font-size: 18px; margin-bottom: 15px; color: #00d2ff; border-bottom: 2px solid #00d2ff; padding-bottom: 8px; display: inline-block; }
+        .footer-section p { font-size: 14px; margin-bottom: 8px; color: #b0bec5; }
+        .footer-bottom { text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 15px; font-size: 13px; color: #90a4ae; }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div><span><i class="fa-solid fa-user-tie"></i> Proprietor: Abani Jana</span></div>
+        <div><span><i class="fa-solid fa-phone"></i> +91-9735654862</span></div>
+    </div>
+    <header>
+        <div class="nav-container">
+            <div class="logo">Software <span>Solution</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+    
+    <section class="services-section">
+        <h2 class="section-title">Our Professional Services</h2>
+        <p class="section-subtitle">Expert Care for Your Technology & Hardware Infrastructure</p>
+        
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=600&q=80" alt="Laptop Repair" class="service-img">
+                    <div class="service-info">
+                        <h3>Laptop Repair & Servicing</h3>
+                        <p>Expert chip-level motherboard repair, screen replacement, keyboard fixing, battery upgrade, and complete laptop servicing.</p>
+                    </div>
+                </div>
+                <div style="padding: 0 20px 20px 20px;">
+		<a href="laptop-repair.html" class="explore-btn"><i class="fa-solid fa-arrow-right"></i> Explore More</a>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=600&q=80" alt="Desktop PC Repair" class="service-img">
+                    <div class="service-info">
+                        <h3>Desktop Computer Repair</h3>
+                        <p>PC diagnostics, custom assembling, RAM & SSD upgrades, power supply troubleshooting, and OS installation.</p>
+                    </div>
+                </div>
+                <div style="padding: 0 20px 20px 20px;">
+                    <a href="desktop-repair.html" class="explore-btn"><i class="fa-solid fa-arrow-right"></i> Explore More</a>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=600&q=80" alt="Printer Servicing" class="service-img">
+                    <div class="service-info">
+                        <h3>Printer Servicing & Refilling</h3>
+                        <p>Repairing inkjet, laser, and multi-function printers, resolving paper jams, head cleaning, and cartridge refilling.</p>
+                    </div>
+                </div>
+                <div style="padding: 0 20px 20px 20px;">
+                    <a href="printer-repair.html" class="explore-btn"><i class="fa-solid fa-arrow-right"></i> Explore More</a>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-card">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="Data Recovery" class="service-img">
+                    <div class="service-info">
+                        <h3>Data Recovery & Security</h3>
+                        <p>Recover lost or deleted data from hard drives, SSDs, and pen drives, plus antivirus installation and virus removal.</p>
+                    </div>
+                </div>
+                <div style="padding: 0 20px 20px 20px;">
+                    <a href="data-recovery.html" class="explore-btn"><i class="fa-solid fa-arrow-right"></i> Explore More</a>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="service-card">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=600&q=80" alt="Network Setup" class="service-img">
+                    <div class="service-info">
+                        <h3>Network & LAN Setup</h3>
+                        <p>End-to-end office networking, router configuration, Wi-Fi extender setup, and structured cabling for seamless operations.</p>
+                    </div>
+                </div>
+                <div style="padding: 0 20px 20px 20px;">
+                    <a href="network-setup.html" class="explore-btn"><i class="fa-solid fa-arrow-right"></i> Explore More</a>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="service-card">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=600&q=80" alt="CCTV & Software" class="service-img">
+                    <div class="service-info">
+                        <h3>CCTV & Software Solution</h3>
+                        <p>24/7 surveillance camera setup, biometric attendance installation, and custom software development tailored to your needs.</p>
+                    </div>
+                </div>
+                <div style="padding: 0 20px 20px 20px;">
+                    <a href="cctv-software.html" class="explore-btn"><i class="fa-solid fa-arrow-right"></i> Explore More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section"><h3>Software Solution</h3><p>Your reliable partner for custom software solutions and complete IT support.</p></div>
+            <div class="footer-section"><h3>Contact Information</h3><p><i class="fa-solid fa-user"></i> <strong>Proprietor:</strong> Abani Jana</p><p><i class="fa-solid fa-phone"></i> <strong>Mobile:</strong> +91 97356-54862</p></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Software Solution. All Rights Reserved.</p></div>
+    </footer>
+</body>
+</html>

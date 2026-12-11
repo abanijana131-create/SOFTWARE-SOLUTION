@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Software Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0f2027; color: #ffffff; display: flex; flex-direction: column; min-height: 100vh; }
+        .top-bar { background: rgba(0, 0, 0, 0.85); color: #ecf0f1; padding: 10px 20px; font-size: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .top-bar span { margin-right: 20px; }
+        .top-bar i { color: #00d2ff; margin-right: 5px; }
+        header { background: rgba(15, 32, 39, 0.95); backdrop-filter: blur(10px); box-shadow: 0 4px 20px rgba(0,0,0,0.5); position: sticky; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+        .logo { font-size: 26px; font-weight: bold; color: #ffffff; text-transform: uppercase; letter-spacing: 1px; }
+        .logo span { color: #00d2ff; }
+        .nav-links { list-style: none; display: flex; gap: 25px; }
+        .nav-links a { text-decoration: none; color: #cfd8dc; font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: #00d2ff; }
+        .contact-section { max-width: 1200px; margin: 60px auto; padding: 0 20px; flex: 1; width: 100%; }
+        .section-title { text-align: center; font-size: 36px; margin-bottom: 10px; color: #ffffff; }
+        .section-subtitle { text-align: center; color: #00d2ff; font-size: 16px; margin-bottom: 50px; }
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; }
+        .contact-info-card, .contact-form-card { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); padding: 40px; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.3); }
+        .contact-info-card h3, .contact-form-card h3 { font-size: 24px; color: #00d2ff; margin-bottom: 25px; border-bottom: 2px solid #00d2ff; padding-bottom: 10px; display: inline-block; }
+        .info-item { display: flex; align-items: flex-start; margin-bottom: 25px; }
+        .info-item i { font-size: 22px; color: #00d2ff; margin-right: 15px; margin-top: 3px; }
+        .info-item h4 { font-size: 16px; color: #ffffff; margin-bottom: 5px; }
+        .info-item p { font-size: 14px; color: #cfd8dc; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-size: 14px; color: #cfd8dc; margin-bottom: 8px; }
+        .form-control { width: 100%; padding: 12px 15px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; color: #ffffff; font-size: 15px; outline: none; }
+        .form-control:focus { border-color: #00d2ff; }
+        textarea.form-control { resize: vertical; height: 120px; }
+        .submit-btn { background: #00d2ff; color: #0f2027; padding: 12px 30px; border: none; border-radius: 30px; font-weight: bold; font-size: 16px; cursor: pointer; transition: background 0.3s; width: 100%; box-shadow: 0 4px 15px rgba(0, 210, 255, 0.4); }
+        .submit-btn:hover { background: #3a7bd5; color: #ffffff; }
+        footer { background: rgba(11, 24, 30, 0.95); color: #ecf0f1; padding: 40px 20px 20px 20px; border-top: 1px solid rgba(255, 255, 255, 0.1); margin-top: auto; }
+        .footer-content { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 30px; }
+        .footer-section h3 { font-size: 18px; margin-bottom: 15px; color: #00d2ff; border-bottom: 2px solid #00d2ff; padding-bottom: 8px; display: inline-block; }
+        .footer-section p { font-size: 14px; margin-bottom: 8px; color: #b0bec5; }
+        .footer-bottom { text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 15px; font-size: 13px; color: #90a4ae; }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div><span><i class="fa-solid fa-user-tie"></i> Proprietor: Abani Jana</span></div>
+        <div><span><i class="fa-solid fa-phone"></i> +91-9735654862</span></div>
+    </div>
+    <header>
+        <div class="nav-container">
+            <div class="logo">Software <span>Solution</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+    <section class="contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">We are here to help you with all your IT and software needs</p>
+        <div class="contact-grid">
+            <div class="contact-info-card">
+                <h3>Contact Info</h3>
+                <div class="info-item"><i class="fa-solid fa-user-tie"></i><div><h4>Proprietor</h4><p>Abani Jana</p></div></div>
+                <div class="info-item"><i class="fa-solid fa-phone"></i><div><h4>Phone Number</h4><p>+91 97356-54862</p></div></div>
+                <div class="info-item"><i class="fa-solid fa-envelope"></i><div><h4>Email Address</h4><p>softwaresolution@gmail.com</p></div></div>
+                <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><h4>Location</h4><p>West Bengal, India</p></div></div>
+            </div>
+            <div class="contact-form-card">
+                <h3>Send Us a Message</h3>
+                <form action="#" method="POST">
+                    <div class="form-group"><label>Your Name</label><input type="text" class="form-control" placeholder="Enter your full name" required></div>
+                    <div class="form-group"><label>Phone Number</label><input type="tel" class="form-control" placeholder="Enter your mobile number" required></div>
+                    <div class="form-group"><label>Your Message</label><textarea class="form-control" placeholder="Write your requirements here..." required></textarea></div>
+                    <button type="submit" class="submit-btn"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section"><h3>Software Solution</h3><p>Your reliable partner for custom software solutions and complete IT support.</p></div>
+            <div class="footer-section"><h3>Contact Information</h3><p><i class="fa-solid fa-user"></i> <strong>Proprietor:</strong> Abani Jana</p><p><i class="fa-solid fa-phone"></i> <strong>Mobile:</strong> +91 97356-54862</p></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Software Solution. All Rights Reserved.</p></div>
+    </footer>
+</body>
+</html>

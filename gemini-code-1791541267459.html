@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Software Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0f2027; color: #ffffff; display: flex; flex-direction: column; min-height: 100vh; }
+        .top-bar { background: rgba(0, 0, 0, 0.85); color: #ecf0f1; padding: 10px 20px; font-size: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .top-bar span { margin-right: 20px; }
+        .top-bar i { color: #00d2ff; margin-right: 5px; }
+        header { background: rgba(15, 32, 39, 0.95); backdrop-filter: blur(10px); box-shadow: 0 4px 20px rgba(0,0,0,0.5); position: sticky; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+        .logo { font-size: 26px; font-weight: bold; color: #ffffff; text-transform: uppercase; letter-spacing: 1px; }
+        .logo span { color: #00d2ff; }
+        .nav-links { list-style: none; display: flex; gap: 25px; }
+        .nav-links a { text-decoration: none; color: #cfd8dc; font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: #00d2ff; }
+        .hero { position: relative; text-align: center; padding: 120px 20px; display: flex; flex-direction: column; justify-content: center; align-items: center; background: linear-gradient(135deg, rgba(15, 32, 39, 0.9), rgba(44, 83, 100, 0.9)), url('baner_2.jpg'); background-size: cover; background-position: center; border-bottom: 3px solid #00d2ff; }
+        .hero h1 { font-size: 45px; margin-bottom: 10px; text-shadow: 0 2px 8px rgba(0,0,0,0.7); }
+        .hero h3 { font-size: 24px; font-weight: 400; margin-bottom: 20px; color: #00d2ff; text-shadow: 0 2px 6px rgba(0,0,0,0.7); }
+        .hero p { font-size: 16px; color: #e0e0e0; line-height: 1.6; margin-bottom: 30px; text-shadow: 0 1px 4px rgba(0,0,0,0.7); }
+        .cta-btn { display: inline-block; background: #00d2ff; color: #0f2027; padding: 12px 30px; border-radius: 30px; font-weight: bold; text-decoration: none; transition: background 0.3s, transform 0.3s; box-shadow: 0 4px 15px rgba(0, 210, 255, 0.4); }
+        .cta-btn:hover { background: #3a7bd5; color: #ffffff; transform: translateY(-2px); }
+
+        /* Google AdSense Space Styling */
+        .ads-container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 2px dashed rgba(0, 210, 255, 0.4);
+            border-radius: 10px;
+            text-align: center;
+        }
+        .ads-container p {
+            color: #90a4ae;
+            font-size: 13px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        footer { background: rgba(11, 24, 30, 0.95); color: #ecf0f1; padding: 40px 20px 20px 20px; border-top: 1px solid rgba(255, 255, 255, 0.1); margin-top: auto; }
+        .footer-content { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 30px; }
+        .footer-section h3 { font-size: 18px; margin-bottom: 15px; color: #00d2ff; border-bottom: 2px solid #00d2ff; padding-bottom: 8px; display: inline-block; }
+        .footer-section p { font-size: 14px; margin-bottom: 8px; color: #b0bec5; }
+        .footer-bottom { text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 15px; font-size: 13px; color: #90a4ae; }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div><span><i class="fa-solid fa-user-tie"></i> Proprietor: Abani Jana[cite: 5]</span></div>
+        <div><span><i class="fa-solid fa-phone"></i> +91-9735654862[cite: 5]</span></div>
+    </div>
+    <header>
+        <div class="nav-container">
+            <div class="logo">Software <span>Solution</span>[cite: 5]</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a>[cite: 5]</li>
+                <li><a href="services.html">Services</a>[cite: 5]</li>
+                <li><a href="about.html">About Us</a>[cite: 5]</li>
+                <li><a href="contact.html">Contact Us</a>[cite: 5]</li>
+            </ul>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div>
+            <h1>Software Solution</h1>
+            <h3>Proprietor: Abani Jana</h3>
+            <p>Your trusted partner for modern software development, web applications, IT hardware, and professional digital services[cite: 5].</p>
+            <a href="services.html" class="cta-btn"><i class="fa-solid fa-screwdriver-wrench"></i> Explore Services</a>
+        </div>
+    </section>
+
+    <!-- Google AdSense Space -->
+    <div class="ads-container">
+        <p><i class="fa-solid fa-rectangle-ad"></i> Advertisement Space (Google AdSense)</p>
+        <!-- ভবিষ্যতে এখানে আপনার Google AdSense এর <script> কোডটি পেস্ট করতে হবে -->
+        <div style="min-height: 90px; display: flex; align-items: center; justify-content: center; color: #cfd8dc; font-size: 14px;">
+            [ AdSense Banner Will Appear Here ]
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section"><h3>Software Solution</h3><p>Custom software and IT infrastructure solutions tailored for your business needs[cite: 5].</p></div>
+            <div class="footer-section"><h3>Contact Information</h3><p><i class="fa-solid fa-user"></i> <strong>Proprietor:</strong> Abani Jana</p><p><i class="fa-solid fa-phone"></i> <strong>Mobile:</strong> +91 97356-54862</p></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Software Solution. All Rights Reserved.</p></div>
+    </footer>
+</body>
+</html>
